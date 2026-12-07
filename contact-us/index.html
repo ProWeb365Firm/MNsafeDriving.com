@@ -61,7 +61,6 @@
 :where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
 :root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
 </style>
-<link rel="stylesheet" id="contact-form-7-css" href="/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=5.6.4" type="text/css" media="all">
 <link rel="stylesheet" id="bootstrap-css" href="/wp-content/themes/constrau/assets/libs/bootstrap/css/bootstrap.min.css" type="text/css" media="all">
 <link rel="stylesheet" id="flaticon-arrows-css" href="/wp-content/themes/constrau/assets/libs/flaticon/arrows/flaticon.css" type="text/css" media="all">
 <link rel="stylesheet" id="flaticon-construction-css" href="/wp-content/themes/constrau/assets/libs/flaticon/construction/flaticon.css" type="text/css" media="all">
@@ -728,6 +727,7 @@ article.post-wrap .post-footer .post-readmore-constrau a,
 				}
 			//});
 		  };</script>
+<link rel="stylesheet" id="msd-forms-css" href="/msd-forms.css?ver=1">
 </head>
 
 <body data-rsssl="1" class="page-template page-template-elementor_header_footer page page-id-811 elementor-default elementor-template-full-width elementor-kit-8 elementor-page elementor-page-811"><div class="ova-wrapp">
@@ -903,39 +903,30 @@ article.post-wrap .post-footer .post-readmore-constrau a,
 				<div class="elementor-widget-container">
 					<div class="elementor-shortcode"><div role="form" class="wpcf7" id="wpcf7-f834-p811-o1" lang="en-US" dir="ltr">
 <div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
-<form action="/contact-us?simply_static_page=57245#wpcf7-f834-p811-o1" method="post" class="wpcf7-form init" novalidate="novalidate" data-status="init">
-<div style="display: none;">
-<input type="hidden" name="_wpcf7" value="834">
-<input type="hidden" name="_wpcf7_version" value="5.6.4">
-<input type="hidden" name="_wpcf7_locale" value="en_US">
-<input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f834-p811-o1">
-<input type="hidden" name="_wpcf7_container_post" value="811">
-<input type="hidden" name="_wpcf7_posted_data_hash" value="">
-<input type="hidden" name="_wpcf7_recaptcha_response" value="">
-</div>
+<form action="https://forms.mnsafedriving.com/send.php" method="post" class="msd-form wpcf7-form" aria-label="Contact form" novalidate>
+<input type="hidden" name="_back" value="/contact-us/">
+<div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><input type="text" name="website_url" value="" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore data-form-type="other"></div>
 <div class="contact-5">
 <div class="con">
 <div class="input name">
-   <span class="wpcf7-form-control-wrap" data-name="your-name"><input type="text" name="your-name" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Your Name*"></span>
+   <span class="wpcf7-form-control-wrap" data-name="your-name"><input type="text" name="your-name" value="" size="40" maxlength="100" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" required aria-required="true" aria-invalid="false" placeholder="Your Name*" autocomplete="name"></span>
  </div>
 <div class="input email">
-   <span class="wpcf7-form-control-wrap" data-name="your-email"><input type="email" name="your-email" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-email wpcf7-validates-as-required wpcf7-validates-as-email" aria-required="true" aria-invalid="false" placeholder="Your Email*"></span>
- </div>
-<div class="input telephone">
-   <span class="wpcf7-form-control-wrap" data-name="your-phone"><input type="text" name="your-phone" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Phone Number*"></span>
+   <span class="wpcf7-form-control-wrap" data-name="your-email"><input type="email" name="your-email" value="" size="40" maxlength="200" class="wpcf7-form-control wpcf7-text wpcf7-email wpcf7-validates-as-required wpcf7-validates-as-email" required aria-required="true" aria-invalid="false" placeholder="Your Email*" autocomplete="email"></span>
  </div>
 <div class="input website">
-   <span class="wpcf7-form-control-wrap" data-name="your-phone"><input type="text" name="your-phone" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Your Phone Number *"></span>
+   <span class="wpcf7-form-control-wrap" data-name="your-phone"><input type="tel" name="your-phone" value="" size="40" maxlength="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" required aria-required="true" aria-invalid="false" placeholder="Phone Number*" autocomplete="tel"></span>
  </div>
 </div>
 <div class="con">
 <div class="message">
-    <span class="wpcf7-form-control-wrap" data-name="your-message"><textarea name="your-message" cols="40" rows="10" class="wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Message*"></textarea></span>
+    <span class="wpcf7-form-control-wrap" data-name="your-message"><textarea name="your-message" cols="40" rows="10" maxlength="2000" class="wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required" required aria-required="true" aria-invalid="false" placeholder="Message*"></textarea></span>
   </div>
 </div>
-<p><input type="submit" value="SEND MESSAGE" class="wpcf7-form-control has-spinner wpcf7-submit">
+<div class="msd-turnstile"><div class="cf-turnstile" data-sitekey="0x4AAAAAAGknWGWc6I-MeooW"></div></div>
+<p><input type="submit" value="SEND MESSAGE" class="wpcf7-form-control wpcf7-submit">
 </p></div>
-<div class="wpcf7-response-output" aria-hidden="true"></div></form></div></div>
+<div class="msd-response" role="status" aria-live="polite" hidden></div></form></div></div>
 				</div>
 				</div>
 					</div>
@@ -1067,27 +1058,13 @@ article.post-wrap .post-footer .post-readmore-constrau a,
 <style id="rs-plugin-settings-inline-css" type="text/css">
 #rs-demo-id {}
 </style>
-<script type="text/javascript" src="/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=5.6.4" id="swv-js"></script>
-<script type="text/javascript" id="contact-form-7-js-extra">
-/* <![CDATA[ */
-var wpcf7 = {"api":{"root":"\/wp-json\/","namespace":"contact-form-7\/v1"},"cached":"1"};
-/* ]]> */
-</script>
-<script type="text/javascript" src="/wp-content/plugins/contact-form-7/includes/js/index.js?ver=5.6.4" id="contact-form-7-js"></script>
 <script type="text/javascript" src="/wp-content/plugins/revslider/public/assets/js/rbtools.min.js?ver=6.5.18" defer async id="tp-tools-js"></script>
 <script type="text/javascript" src="/wp-content/plugins/revslider/public/assets/js/rs6.min.js?ver=6.5.21" defer async id="revmin-js"></script>
 <script type="text/javascript" src="/wp-content/themes/constrau/assets/libs/bootstrap/js/bootstrap.bundle.min.js" id="bootstrap-js"></script>
 <script type="text/javascript" src="/wp-content/themes/constrau/assets/libs/select2/select2.min.js" id="select2-js"></script>
 <script type="text/javascript" src="/wp-content/themes/constrau/assets/libs/video.popup.js?ver=6.7.2" id="video-popup-js"></script>
 <script type="text/javascript" src="/wp-content/themes/constrau/assets/js/script.js" id="constrau-script-js"></script>
-<script type="text/javascript" src="https://www.google.com/recaptcha/api.js?render=6LeVna8aAAAAACAMWrQ9SGMxexAVJVy1jheXr8m9&amp;ver=3.0" id="google-recaptcha-js"></script>
 <script type="text/javascript" src="/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0" id="wp-polyfill-js"></script>
-<script type="text/javascript" id="wpcf7-recaptcha-js-extra">
-/* <![CDATA[ */
-var wpcf7_recaptcha = {"sitekey":"6LeVna8aAAAAACAMWrQ9SGMxexAVJVy1jheXr8m9","actions":{"homepage":"homepage","contactform":"contactform"}};
-/* ]]> */
-</script>
-<script type="text/javascript" src="/wp-content/plugins/contact-form-7/modules/recaptcha/index.js?ver=5.6.4" id="wpcf7-recaptcha-js"></script>
 <script type="text/javascript" src="/wp-content/plugins/ova-framework/assets/js/script-elementor.js?ver=6.7.2" id="script-elementor-js"></script>
 <script type="text/javascript" src="/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.6.4" id="elementor-pro-webpack-runtime-js"></script>
 <script type="text/javascript" src="/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.6.5" id="elementor-webpack-runtime-js"></script>
@@ -1114,5 +1091,7 @@ var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false
 </script>
 <script type="text/javascript" src="/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.6.5" id="elementor-frontend-js"></script>
 <script type="text/javascript" src="/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=3.6.4" id="pro-elements-handlers-js"></script>
-	</body><!-- /body -->
+	<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script src="/msd-forms.js?ver=1" defer></script>
+</body><!-- /body -->
 </html>
